@@ -1,0 +1,60 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Montero, Samuel": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.22540213.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000787",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000787",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS Scans",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "32.05 MB (73 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of continuous-wave recordings acquired with a NIRx system at 760 and 850 nm. It comprises 72 recordings from 18 subjects (about 3.8 hours in total), converted to BIDS-NIRS with SNIRF files. Each run contains event markers with trigger codes 1, 2, 4 and 8. This copy is derived from a public figshare release.",
+  "methods_description": "Recordings were acquired with a NIRx system using NIRStar (raw continuous-wave intensity at 760 and 850 nm). NIRx exports (.hdr, .wl1, .wl2) were converted to SNIRF 1.1 without filtering, resampling or cropping. Events were taken from the header marker table, with each pair of start/end markers written as one event.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "NIRx"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "continuous-wave"
+    }
+  ],
+  "source_hash": "f5cd0e01d2883873afaf4c1044fac46e90d43c435aeb6730df9882443e5a4557"
+}
