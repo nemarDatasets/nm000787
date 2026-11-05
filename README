@@ -1,0 +1,58 @@
+# fNIRS Scans
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+The data set is provided in the native NIRStar format (.wl1 and .wl2 file
+
+## Source
+
+- Repository: figshare (figshare:22540213)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.22540213.v1
+- URL: https://figshare.com/articles/dataset/fNIRS_Scans/22540213
+- Creators (repository metadata): Montero, Samuel
+- Publication year: 2023
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 72 of 72 selected (nirx files in the release); subjects: 18; total duration: 3.812 h.
+- fNIRS recording files found by the census, by format: {'nirx': 72}. Only the nirx files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'matlabdrivetag': 378, 'mat': 141}. They stay available from the source repository.
+- Per run, the NIRx probeInfo.mat (NIRStar template-head optode positions), nirsInfo.mat, NIRSlab exportData text files (oxy-, deoxy-, total Hb and O2sat), Detectors and Conditions folders (including a second .evt copy), .inf (NIRStar subject-information form), .set, .tpl, .avg, .dat and _config.txt files are not converted; they stay available from the source.
+- Tasks (BIDS task labels): unknown.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (NIRx .wl1/.wl2).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 3744}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 18 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+
+## Conversion
+
+- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 72 of 72 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: NIRx export: events from hdr; positions (probeInfo.mat) not converted; NIRx hdr markers are start/end pairs of one code: one event per pair, duration = end - start.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 288 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- In every run the NIRStar header marker table holds 4 pairs of markers with the same trigger code (codes 1, 2, 4, 8, one pair each, in varying order); the NIRStar .evt file lists only the first of each pair. Each pair is written as one event: onset = first marker, duration = second - first (6.5-12.4 s).
+- Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 2; 4; 8.
+
+## Known gaps
+
+- no associated paper identified.
+- the release states no paradigm and no associated paper was identified; the zip file is named GVS_fNIRS_scans.zip.
+
