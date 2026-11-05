@@ -1,0 +1,19 @@
+# Quality checks of this copy (enrich lane, qc.py)
+
+## Units (units.json)
+
+- Verdict: OK (72 of 72 recordings read).
+- raw: OK in 72 recordings; declared units channels.tsv {"n/a": 3744}, SNIRF {"none": 3744}; median channel SD 0.0075083
+- Sampling: sidecar SamplingFrequency {"3.90625": 72}; 0 recordings differ >1% from the SNIRF time vector; time unit {"s": 72}.
+- Events: 288 events in 72 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
+- Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
+
+## Channels (channels.json, recordings.tsv, PNG)
+
+- Channels per recording: {"52": 72}; subjects 18; recordings per subject {"4": 18}.
+- Sources used {"16": 72}, detectors used {"8": 72}, S-D pairs {"26": 72}, wavelengths {"760,850": 72}.
+- Channel types: {"raw": 3744}; short channels (pairs per recording): {"0": 72} ({"3D distance < 15 mm": 72}).
+- Layout: CONSISTENT (1 layouts, main layout in 1.0 of recordings).
+- Signal: {"n_channels_total": 3744, "pct_channels_flat_gt50": 0.0, "pct_channels_nan_gt50": 0.0, "pct_channels_saturated_gt5": 0.0, "sci_median_of_recordings": 0.954454, "cardiac_frac_median_of_recordings": 0.204366}.
+- Outliers: 21 recordings, 5 subjects (robust z beyond 3.5 on SCI, cardiac power or signal SD; >20% flat/NaN/saturated channels).
+- cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only).
