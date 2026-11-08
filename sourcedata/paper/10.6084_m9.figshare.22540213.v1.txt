@@ -1,0 +1,32 @@
+# Plain text of the repository record: Montero, Samuel (first author) (2023). fNIRS Scans. https://doi.org/10.6084/m9.figshare.22540213.v1
+# Source of this copy: https://api.datacite.org/dois/10.6084%2Fm9.figshare.22540213.v1 (version n/a), retrieved 2026-11-08T15:29:19Z; source sha256 982635b8c3a20ee373f0e2196aea681b63a3dc9e5ef46bf0b3f71b5bf5a34205.
+# Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: fNIRS Scans
+
+Creators: Montero, Samuel
+
+Publisher: figshare; publication year 2023; DOI 10.6084/m9.figshare.22540213.v1; version None
+
+## record > rights
+
+Rights: Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/legalcode
+
+## record > description (Abstract)
+
+The data set is provided in the native NIRStar format (.wl1 and .wl2 file format).
+
+## record > related identifiers
+
+IsIdenticalTo DOI 10.6084/m9.figshare.22540213
+
+## record > subjects
+
+Subject: Other biomedical and clinical sciences not elsewhere classified
+
+## record > description (figshare)
+
+The data set is provided in the native NIRStar format (.wl1 and .wl2 file format).

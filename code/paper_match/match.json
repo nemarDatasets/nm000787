@@ -1,0 +1,89 @@
+{
+ "nm": "nm000787",
+ "written_utc": "2026-11-08T16:53:58Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000787",
+  "branch": "main",
+  "sha": "6fbb7cfbf2ff25ccec1752f05c043fc98d10031c",
+  "commit_date": "2026-11-05T19:16:43+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:24:38Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.6084/m9.figshare.22540213.v1",
+  "title": "fNIRS Scans",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.22540213.v1",
+  "indexed_text": "text/nm000787__9.txt",
+  "kind": "repository-record",
+  "first_author": "Montero, Samuel",
+  "year": 2023,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000787.txt",
+  "meta": "text/nm000787.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "only the figshare record (title 'fNIRS Scans', creator Montero, 2023, CC BY 4.0); no linked paper",
+    "deposit": "ReferencesAndLinks figshare 10.6084/m9.figshare.22540213.v1 only",
+    "quote": "The data set is provided in the native NIRStar format (.wl1 and .wl2 file format).",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.22540213.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.22540213.v1; record > description (Abstract), paragraph 4 of text/nm000787__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "not stated in the record",
+    "deposit": "18 sub-* folders, 72 snirf"
+   },
+   {
+    "what": "task",
+    "paper": "not stated",
+    "deposit": "TaskName unknown"
+   },
+   {
+    "what": "device",
+    "paper": "native NIRStar .wl1/.wl2 export",
+    "deposit": "NIRScout 16x24 header; 3.90625 Hz; 760/850"
+   },
+   {
+    "what": "authors",
+    "paper": "Montero, Samuel",
+    "deposit": "Authors: Montero, Samuel"
+   },
+   {
+    "what": "dates",
+    "paper": "figshare 2023",
+    "deposit": "Name '(Montero 2023)'"
+   }
+  ],
+  "note": "repository record has a one-sentence description; nothing beyond the file format"
+ },
+ "fields": [],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS scans (Montero 2023)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}
