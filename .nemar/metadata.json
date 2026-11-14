@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS scans (Montero 2023)",
-  "description": "Continuous-wave fNIRS recordings from 18 participants (72 runs, about 3.8 hours) originally released on figshare by Montero (2023) in native NIRStar format and converted here to BIDS-NIRS (SNIRF). Data are raw CW intensity at 760 and 850 nm acquired with a NIRx device, with event markers for four trigger codes (1, 2, 4, 8). No associated paper or paradigm description was identified.",
-  "methods_description": "Recordings were acquired with a NIRx system at 760 and 850 nm (raw CW intensity, .wl1/.wl2). NIRx exports were converted to SNIRF 1.1 without filtering, resampling or cropping. Events were taken from the header marker table, with each start/end marker pair written as one event.",
+  "title": "fNIRS recordings of an undescribed task, four runs per participant (Montero 2023)",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 18 participants, with four runs each (72 recordings, about 3.8 hours in total), acquired with a NIRx system at 760 and 850 nm. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release. The task paradigm is not stated in the source. Event markers use four trigger codes (1, 2, 4, 8).",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout system (16x24 header) at about 3.9 Hz, using wavelengths of 760 and 850 nm, and stored as native NIRStar .wl1/.wl2 files. They were converted to SNIRF 1.1 without filtering or resampling. Events come from the header marker table, with each pair of start/end markers written as one event.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,18 +14,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "continuous-wave NIRS"
+      "term": "continuous-wave"
+    },
+    {
+      "term": "NIRx"
     },
     {
       "term": "SNIRF"
-    },
-    {
-      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -51,7 +49,7 @@
     "nirs"
   ],
   "sizes": [
-    "622 MB (74 files)"
+    "1.17 GB (75 files)"
   ],
   "formats": [
     ".json",
@@ -64,5 +62,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "63491aaefa0d191e22d64c96f568994338fb9c2434fbb5841c7fddb4ac587746"
+  "source_hash": "bedbf75102a8188ee4e6efafc3448feb4e947bbc35f33b110021d5cc28e755c9"
 }
