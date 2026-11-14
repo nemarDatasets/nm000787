@@ -1,3 +1,8 @@
+1.0.5
+  - Name changed to "fNIRS recordings of an undescribed task, four runs per participant (Montero 2023)" (was "fNIRS scans (Montero 2023)"); README title updated to match
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.4
   - 1 source ZIP archive replaced by a reviewed masked copy (names inside stored directory paths of 36 MATLAB files and in the name field of 36 recording header files in the archive).
   - The superseded object stays stored and is listed for deletion.

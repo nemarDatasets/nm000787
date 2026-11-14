@@ -1,4 +1,4 @@
-# fNIRS scans (Montero 2023)
+# fNIRS recordings of an undescribed task, four runs per participant (Montero 2023)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -67,7 +67,7 @@ The data set is provided in the native NIRStar format (.wl1 and .wl2 file
 
 - Repository record: Montero, Samuel (first author) (2023). fNIRS Scans. https://doi.org/10.6084/m9.figshare.22540213.v1
 - Association with this dataset: no-paper (data statement: only the figshare record (title 'fNIRS Scans', creator Montero, 2023, CC BY 4.0); no linked paper / deposit ReferencesAndLinks figshare 10.6084/ [...]; N: not stated in the record / deposit 18 sub-* folders, 72 snirf; task: not stated / deposit TaskName unknown; device: native NIRStar .wl1/.wl2 export / deposit NIRScout 16x24 header; 3.90625 Hz; 760/850; authors: Montero, Samuel / deposit Authors: Montero, Samuel).
-- Checked against this deposit at commit 6fbb7cfbf2ff (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 6fbb7cfbf2ff (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.22540213.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
