@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS recordings of an undescribed task, four runs per participant (Montero 2023)",
-  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 18 participants, with four runs per participant (72 recordings, about 3.8 hours in total). Data were acquired with a NIRx system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF). Each run contains four event types (codes 1, 2, 4, 8). The experimental paradigm is not stated in the source release.",
-  "methods_description": "Recordings were made with a NIRx NIRScout system in native NIRStar format (.wl1/.wl2) at 760 and 850 nm, with a sampling rate of about 3.9 Hz. They were converted to SNIRF 1.1 without filtering, resampling or rescaling. Events come from the header marker table, with each pair of start/end markers written as one event.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 18 participants, with four runs each (72 recordings, about 3.8 hours in total), acquired with a NIRx system at 760 and 850 nm. The task is not described in the source release. Event markers use trigger codes 1, 2, 4 and 8. The recordings were converted from native NIRStar format to BIDS-NIRS (SNIRF) without filtering or resampling.",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout system at about 3.9 Hz using wavelengths of 760 and 850 nm, and exported as NIRStar .wl1/.wl2 files. They were converted to SNIRF 1.1 with channels ordered by source-detector key and events taken from the header marker table. The converted files were checked by re-reading them and comparing samples, time vector and channels with the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,10 +20,13 @@
       "term": "continuous-wave"
     },
     {
+      "term": "NIRx"
+    },
+    {
       "term": "SNIRF"
     },
     {
-      "term": "NIRx"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -62,5 +65,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "a02f039d78653c4a44c6a77ffc1ad2af8912032f4ab49a8399fe67d6f8208a65"
+  "source_hash": "8037722aebecbe2a3eb777e39e5cd7487ce83b4957032a2f94201bbc95666a13"
 }
