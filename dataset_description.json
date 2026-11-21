@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS recordings of an undescribed task, four runs per participant (Montero 2023)",
+  "Name": "fNIRS Scans: Native NIRStar recordings in .wl1 and .wl2 formats",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
