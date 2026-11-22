@@ -1,3 +1,7 @@
+1.0.10
+  - Added verified EthicsApprovals (Ethical committee of the Faculty of Medicine at the Universidad Autónoma de Puebla, SIEP/C. I/2019/319) from Hernández-Román et al. (2023, doi:10.1111/ejn.16041 AAM).
+  - Added https://doi.org/10.1111/ejn.16041 to ReferencesAndLinks and documented Ethics in README.
+
 1.0.9
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 

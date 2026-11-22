@@ -8,7 +8,8 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.22540213.v1",
-    "https://figshare.com/articles/dataset/fNIRS_Scans/22540213"
+    "https://figshare.com/articles/dataset/fNIRS_Scans/22540213",
+    "https://doi.org/10.1111/ejn.16041"
   ],
   "GeneratedBy": [
     {
@@ -25,5 +26,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.9"
+  "Version": "1.0.10",
+  "EthicsApprovals": [
+    "Ethical committee of the Faculty of Medicine at the Universidad Autónoma de Puebla (SIEP/C. I/2019/319)"
+  ]
 }
