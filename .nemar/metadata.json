@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Scans: Native NIRStar recordings in .wl1 and .wl2 formats",
-  "description": "Continuous-wave fNIRS recordings from 18 participants, four runs each (72 recordings, about 3.8 hours), acquired with a NIRx system at 760 and 850 nm. The data are converted from native NIRStar .wl1/.wl2 files to BIDS-NIRS (SNIRF). Each run contains four marker pairs (codes 1, 2, 4, 8) written as events. The task is not described in the release. The original files appear to come from a galvanic vestibular stimulation fNIRS study.",
-  "methods_description": "Recordings were made with a NIRx NIRScout system (16x24 header) at a sampling rate of about 3.9 Hz and wavelengths of 760 and 850 nm. Each participant completed four runs, each with four marker pairs of 6.5-12.4 s. Native NIRStar exports were converted to SNIRF 1.1 without filtering, resampling or cropping. Ethics approval was granted by the Faculty of Medicine at the Universidad Autónoma de Puebla.",
+  "description": "Continuous-wave fNIRS recordings from 18 participants, four runs each (72 recordings, about 3.8 hours in total), acquired with a NIRx system at 760 and 850 nm. Recordings are provided as BIDS-NIRS (SNIRF) conversions of the native NIRStar .wl1/.wl2 files. Each run contains four condition markers (codes 1, 2, 4, 8), converted to events. The ethics approval refers to a galvanic vestibular stimulation fNIRS study, but the release itself states no paradigm.",
+  "methods_description": "Raw continuous-wave fNIRS was recorded with a NIRx NIRScout system (16x24 header, 3.90625 Hz sampling, wavelengths 760 and 850 nm). Native NIRStar files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Events come from the header marker table, with start/end marker pairs written as single events with durations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,19 +14,18 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "NIRx"
     },
     {
-      "term": "continuous-wave"
+      "term": "SNIRF"
     },
     {
       "term": "galvanic vestibular stimulation"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -71,5 +70,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "5f8ecf60ba267a8b3c4ef3dfb29d23f3f824c355e742a5d8b5aba8d3c896500f"
+  "source_hash": "480b74ad62635d4428bb90959d135f4b493fd5cef718c30a78cd19e17eb9242a"
 }
