@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS Scans: Native NIRStar recordings in .wl1 and .wl2 formats",
-  "description": "Continuous-wave fNIRS recordings from 18 participants, four runs each (72 recordings, about 3.8 hours in total), acquired with a NIRx system at 760 and 850 nm. Recordings are provided as BIDS-NIRS (SNIRF) conversions of the native NIRStar .wl1/.wl2 files. Each run contains four condition markers (codes 1, 2, 4, 8), converted to events. The ethics approval refers to a galvanic vestibular stimulation fNIRS study, but the release itself states no paradigm.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded with a NIRx NIRScout system (16x24 header, 3.90625 Hz sampling, wavelengths 760 and 850 nm). Native NIRStar files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Events come from the header marker table, with start/end marker pairs written as single events with durations.",
+  "title": "fNIRS Scans",
+  "description": "Continuous-wave fNIRS recordings from 18 participants, with four runs per participant (72 recordings, about 3.8 hours in total), acquired with a NIRx system at 760 and 850 nm. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release. They include template optode positions and 288 stimulus events with trigger codes 1, 2, 4 and 8. The task is not described in the source record.",
+  "methods_description": "Recordings were made with a NIRx NIRScout system (16 sources, 8 detectors) at a sampling rate of about 3.9 Hz, using wavelengths of 760 and 850 nm. The native NIRStar files were converted to SNIRF 1.1. Events were taken from the header marker table, and optode positions were taken from the NIRStar probeInfo template files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,12 +14,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "NIRx"
+    },
+    {
+      "term": "continuous-wave"
     },
     {
       "term": "SNIRF"
@@ -56,7 +57,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.17 GB (75 files)"
+    "1.24 GB (219 files)"
   ],
   "formats": [
     ".json",
@@ -70,5 +71,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "480b74ad62635d4428bb90959d135f4b493fd5cef718c30a78cd19e17eb9242a"
+  "source_hash": "b0a8826bc1d548af6a6d005bc18d9028e5f448e9d73f1d7e3cde8435c7ccd0dc"
 }
