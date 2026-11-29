@@ -1,4 +1,6 @@
-# fNIRS recordings of an undescribed task, four runs per participant (Montero 2023)
+# fNIRS Scans
+
+In short: fNIRS recordings of an undescribed task, four runs per participant (Montero 2023).
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
