@@ -1,3 +1,9 @@
+1.0.14 2026-11-29
+  - sourcedata/figshare_22540213/GVS_fNIRS_scans.zip: rewritten; 72 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+
 1.0.13 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history; dated entries that had no version number are now listed under a version. No change description was removed.
   - Name set to "fNIRS Scans", the title of the upstream record 10.6084/m9.figshare.22540213.v1 as its registry gives it (was "fNIRS Scans: Native NIRStar recordings in .wl1 and .wl2 formats"); README title set to match.
