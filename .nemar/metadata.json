@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Scans (Montero, 2023)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 18 participants, with four runs each (72 recordings, about 3.8 hours in total). The data were acquired with a NIRx system at 760 and 850 nm and converted from native NIRStar format to BIDS-NIRS (SNIRF). Events are marked by four trigger codes, and template optode positions are provided. The task is not described in the source release; the ethics approval relates to a galvanic vestibular stimulation fNIRS study.",
-  "methods_description": "Recordings were acquired with a NIRx NIRScout system (16 sources, 8 detectors, 760/850 nm, about 3.9 Hz) and exported in native NIRStar format (.wl1/.wl2). They were converted to SNIRF 1.1 without filtering or resampling. Events were taken from header markers (trigger codes 1, 2, 4, 8), and optode positions came from NIRStar probeInfo template files.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 18 participants, with four runs each (72 recordings, about 3.8 hours in total), acquired with a NIRx system at 760 and 850 nm. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release. Each run contains four stimulation events with trigger codes 1, 2, 4 and 8. The task is not described in the source record, but the ethics approval refers to a galvanic vestibular stimulation fNIRS study.",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout system (16 sources, 8 detectors) using NIRStar, with wavelengths of 760 and 850 nm and a sampling rate of about 3.9 Hz. Optode positions are template cap-layout coordinates, not digitised per participant. Events come from the NIRStar header marker pairs, written as one event per pair.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,13 +17,13 @@
       "term": "near-infrared spectroscopy"
     },
     {
+      "term": "galvanic vestibular stimulation"
+    },
+    {
       "term": "SNIRF"
     },
     {
       "term": "continuous-wave"
-    },
-    {
-      "term": "galvanic vestibular stimulation"
     }
   ],
   "related_identifiers": [
@@ -67,5 +67,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "9972d29a308b2c03595608652db5a38acb3dc9bdd60f9f7bac758d17c05a99d7"
+  "source_hash": "f6407d9922b1e474ef5886301279f976ccec08a5f0c98d7cf4ea7b745b63c93a"
 }
