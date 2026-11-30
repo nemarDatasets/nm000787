@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Scans",
-  "description": "Continuous-wave fNIRS recordings from 18 participants, with four runs each (72 recordings, about 3.8 hours in total), acquired with a NIRx system at 760 and 850 nm. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release. They include stimulus event markers (codes 1, 2, 4 and 8) and template optode positions. The task is not described in the source record, but the ethics approval refers to a galvanic vestibular stimulation fNIRS study.",
-  "methods_description": "Data were recorded with a NIRx NIRScout system (16 sources, 8 detectors, 760/850 nm, about 3.9 Hz sampling) using NIRStar. Native .wl1/.wl2 files were converted to SNIRF 1.1. Events come from the header marker pairs, and optode positions are template coordinates taken from probeInfo.mat.",
+  "description": "Continuous-wave fNIRS recordings from 18 participants, four runs each (72 recordings, about 3.8 hours in total), acquired with a NIRx system at 760 and 850 nm. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release (Montero, 2023). The release states no paradigm, and the task is undescribed. Event markers use trigger codes 1, 2, 4 and 8. The ethics approval was verified in Hernández-Román et al. (2023, Eur. J. Neurosci.), a paper on galvanic vestibular stimulation and fNIRS. The release does not formally link that paper to these data.",
+  "methods_description": "Raw CW intensity was recorded with a NIRx NIRScout system (16 sources, 8 detectors, 3.90625 Hz, wavelengths 760 and 850 nm) using NIRStar. Optode positions are template positions from probeInfo.mat. Native NIRStar files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,15 +14,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "NIRx"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "galvanic vestibular stimulation"
+    },
+    {
+      "term": "NIRx"
     },
     {
       "term": "BIDS-NIRS"
@@ -56,7 +54,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.24 GB (219 files)"
+    "1.81 GB (220 files)"
   ],
   "formats": [
     ".json",
