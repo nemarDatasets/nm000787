@@ -1,3 +1,13 @@
+1.0.17 2026-11-30
+  - README: the obsolete note that optode positions are NaN was removed (the files carry the template positions added in 1.0.12); the positions are described as template coordinates in millimetres, not participant measurements.
+  - README: sourcedata/figshare_22540213/GVS_fNIRS_scans.zip is described as the sanitized archive (rewritten in 1.0.14 and 1.0.15), not the original; the original unsanitized archive is not in the current tree.
+  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
+  - sourcedata/README: heading no longer calls this copy private.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
+
 1.0.16 2026-11-29
   - Name set to "fNIRS Scans (Montero, 2023)": the upstream title "fNIRS Scans" followed by the author-year of the upstream record, as the submission standards allow.
   - README title set to the dataset Name "fNIRS Scans (Montero, 2023)" (it was "fNIRS Scans").

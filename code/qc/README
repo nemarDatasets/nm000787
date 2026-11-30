@@ -8,7 +8,7 @@
 - Events: 288 events in 72 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv; the PNG plots are not included)
 
 - Channels per recording: {"52": 72}; subjects 18; recordings per subject {"4": 18}.
 - Sources used {"16": 72}, detectors used {"8": 72}, S-D pairs {"26": 72}, wavelengths {"760,850": 72}.
