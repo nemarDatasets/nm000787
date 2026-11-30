@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS Scans",
+  "Name": "fNIRS Scans (Montero, 2023)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -26,7 +26,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.15",
+  "Version": "1.0.16",
   "EthicsApprovals": [
     "Ethical committee of the Faculty of Medicine at the Universidad Autónoma de Puebla (SIEP/C. I/2019/319)"
   ]

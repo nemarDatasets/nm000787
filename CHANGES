@@ -1,3 +1,8 @@
+1.0.16 2026-11-29
+  - Name set to "fNIRS Scans (Montero, 2023)": the upstream title "fNIRS Scans" followed by the author-year of the upstream record, as the submission standards allow.
+  - README title set to the dataset Name "fNIRS Scans (Montero, 2023)" (it was "fNIRS Scans").
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-11-29
   - sourcedata/figshare_22540213/GVS_fNIRS_scans.zip: rewritten; the Name field of 39 NIRx .inf file(s) (a participant name, not a code) blanked. Other entries unchanged.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
