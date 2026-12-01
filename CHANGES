@@ -1,3 +1,12 @@
+1.0.18 2026-12-01
+  - Enrichment: Name 'fNIRS Scans (Montero, 2023)' -> author title.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: HowToAcknowledge citation.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.18 (was 1.0.17).
+
 1.0.17 2026-11-30
   - README: the obsolete note that optode positions are NaN was removed (the files carry the template positions added in 1.0.12); the positions are described as template coordinates in millimetres, not participant measurements.
   - README: sourcedata/figshare_22540213/GVS_fNIRS_scans.zip is described as the sanitized archive (rewritten in 1.0.14 and 1.0.15), not the original; the original unsanitized archive is not in the current tree.

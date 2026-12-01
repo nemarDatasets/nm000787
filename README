@@ -1,4 +1,4 @@
-# fNIRS Scans (Montero, 2023)
+# fNIRS Scans
 
 In short: fNIRS recordings of an undescribed task, four runs per participant (Montero 2023).
 
@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 The data set is provided in the native NIRStar format (.wl1 and .wl2 file
 
+
+## Citation and contact
+
+Montero, Samuel. "fNIRS Scans". https://figshare.com/articles/dataset/fNIRS_Scans/22540213. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare:22540213)
@@ -16,6 +21,17 @@ The data set is provided in the native NIRStar format (.wl1 and .wl2 file
 - Creators (repository metadata): Montero, Samuel
 - Publication year: 2023
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethical committee of the Faculty of Medicine at the Universidad Autónoma de Puebla (SIEP/C. I/2019/319).
+
+
+## At a glance
+
+- 18 participant(s); 72 SNIRF recording(s); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRScout 16x24; sampling 3.90625 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
