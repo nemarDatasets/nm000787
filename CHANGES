@@ -1,3 +1,7 @@
+1.0.21 2026-12-02
+  - dataset_description.json and README: set Name and H1 to 'fNIRS Scans, Montero 2023' (exact upstream Figshare v1 title plus author-year suffix, 25 characters, satisfying both NEMAR upstream-title and minimum-length rules).
+  - No recording or data file changed; Version set to 1.0.21 (was 1.0.20).
+
 1.0.20 2026-12-02
   - dataset_description.json and README: set Name and H1 to 'fNIRS Scans' to match the exact upstream Figshare v1 title (resolving name_differs_from_upstream).
   - No recording or data file changed; Version set to 1.0.20 (was 1.0.19).
