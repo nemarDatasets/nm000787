@@ -1,4 +1,4 @@
-# fNIRS Scans
+# fNIRS Scans (figshare 22540213)
 
 In short: fNIRS recordings of an undescribed task, four runs per participant (Montero 2023).
 
@@ -11,7 +11,7 @@ The data set is provided in the native NIRStar format (.wl1 and .wl2 file
 
 ## Citation and contact
 
-Montero, Samuel. "fNIRS Scans". https://figshare.com/articles/dataset/fNIRS_Scans/22540213. This deposit is a signal-identical BIDS conversion of that release.
+Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figshare.22540213.v1 (CC-BY-4.0); related study: Hernández-Román et al. (2023), Eur. J. Neurosci., https://doi.org/10.1111/ejn.16041. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -23,10 +23,10 @@ Montero, Samuel. "fNIRS Scans". https://figshare.com/articles/dataset/fNIRS_Scan
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: Ethical committee of the Faculty of Medicine at the Universidad Autónoma de Puebla (SIEP/C. I/2019/319).
+- Licence recorded for this deposit: CC-BY-4.0, matching Figshare v1 record 10.6084/m9.figshare.22540213.v1 (CC-BY-4.0).
+- Ethics approvals recorded in dataset_description.json: Ethical committee of the Faculty of Medicine at the Universidad Autónoma de Puebla (SIEP/C. I/2019/319), verified in Hernández-Román et al. (2023), Eur. J. Neurosci., https://doi.org/10.1111/ejn.16041.
 
 
 ## At a glance
@@ -76,8 +76,7 @@ Montero, Samuel. "fNIRS Scans". https://figshare.com/articles/dataset/fNIRS_Scan
 
 ## Known gaps
 
-- no associated paper identified.
-- the release states no paradigm and no associated paper was identified; the zip file is named GVS_fNIRS_scans.zip.
+- The Figshare v1 record metadata does not directly link a journal paper and states no task label (the archive is named `GVS_fNIRS_scans.zip`); ethics approval SIEP/C. I/2019/319 is verified in the related publication Hernández-Román et al. (2023), Eur. J. Neurosci., https://doi.org/10.1111/ejn.16041.
 
 ## Source data, code and quality checks (version 1.0.1)
 
@@ -96,4 +95,5 @@ Montero, Samuel. "fNIRS Scans". https://figshare.com/articles/dataset/fNIRS_Scan
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.
 ## SNIRF container notes
-- All 72 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+- All 72 SNIRF files in the current HEAD were verified directly: all 72 carry non-NaN 3D standard-head template optode coordinates (`sourcePos3D` shape 16x3, `detectorPos3D` shape 8x3, `LengthUnit` = `mm`, matching `optodes.tsv`; not participant-specific digitised measurements). All 72 open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are unchanged.
+- Sanitized archive check (HEAD `sourcedata/figshare_22540213/GVS_fNIRS_scans.zip`): verified directly that all 72 `.hdr` dates are coarsened to Jan 01 (0 non-Jan-01 dates), all 39 `.inf` files that held personal names are blanked (the remaining 33 hold only anonymous alphanumeric subject codes), and no original unsanitized archive is present in HEAD.

@@ -1,3 +1,8 @@
+1.0.19 2026-12-02
+  - dataset_description.json and README: updated Name and H1 to fNIRS Scans (figshare 22540213), removed false no-licence boilerplate for CC-BY-4.0, and reconciled Known gaps with the related publication Hernández-Román et al. (2023, doi:10.1111/ejn.16041).
+  - README: recorded direct exact-head verification of all 72 SNIRF files (non-NaN 3D standard-head template optode coordinates in mm, no NaN optodes) and sanitized sourcedata/figshare_22540213/GVS_fNIRS_scans.zip (0 non-Jan-01 dates, 0 participant names).
+  - No recording or data file changed; Version set to 1.0.19 (was 1.0.18).
+
 1.0.18 2026-12-01
   - Enrichment: Name 'fNIRS Scans (Montero, 2023)' -> author title.
   - Enrichment: SourceDatasets DOI bare.
