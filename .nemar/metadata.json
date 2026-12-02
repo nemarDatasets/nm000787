@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS Scans",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 18 participants, with four runs per participant (72 SNIRF recordings, about 3.8 hours in total). It is a BIDS-NIRS conversion of a public figshare release, with continuous-wave intensity data at 760 and 850 nm recorded on a NIRx NIRScout system. Each run contains four stimulation events. The archive name and a related study suggest galvanic vestibular stimulation, but the task is not labelled in the source.",
-  "methods_description": "Data were acquired with a NIRx NIRScout 16x24 system (16 sources, 8 detectors) at 3.90625 Hz and wavelengths of 760 and 850 nm. Native NIRStar files were converted to SNIRF 1.1 without filtering or resampling. Optode positions are template positions from probeInfo.mat. Events come from the header marker pairs, with one event per pair.",
+  "title": "fNIRS Scans, Montero 2023",
+  "description": "Continuous-wave fNIRS recordings from 18 participants (72 runs, about 3.8 hours in total) acquired with a NIRx NIRScout system at 760 and 850 nm. Each participant completed four runs containing event markers with codes 1, 2, 4 and 8. The data are a signal-identical BIDS-NIRS (SNIRF) conversion of a public figshare release. The related study concerns galvanic vestibular stimulation.",
+  "methods_description": "Recordings were made with a NIRx NIRScout 16x24 system (16 sources, 8 detectors) at a sampling rate of 3.90625 Hz, using wavelengths of 760 and 850 nm. Native NIRStar files were converted to SNIRF 1.1 without filtering or resampling. Optode positions are template cap-layout coordinates, not digitised per participant.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,7 @@
       "term": "SNIRF"
     },
     {
-      "term": "NIRx"
-    },
-    {
-      "term": "BIDS-NIRS"
+      "term": "continuous-wave"
     }
   ],
   "related_identifiers": [
@@ -70,5 +67,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "d322f829021f793acb31639c06c6194e4be8a5d4478727abd8a03db3062abb0a"
+  "source_hash": "de33b6457414ebf0f7ca167d23829b6180e6abc6542398f526ac9fe3e7e59181"
 }
