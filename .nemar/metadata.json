@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Scans, Montero 2023",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 18 participants, with four runs per participant (72 recordings, about 3.8 hours in total). Data were acquired with a NIRx NIRScout system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF) from a public figshare release. The release is linked to a study of galvanic vestibular stimulation, and the recordings include event markers with four condition codes.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 (16 sources, 8 detectors) at 760 and 850 nm with a sampling rate of 3.90625 Hz. Native NIRStar files were converted to SNIRF 1.1 without filtering or resampling. Optode positions are template-head coordinates from NIRStar probeInfo files. Events come from header marker pairs with codes 1, 2, 4 and 8.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 18 participants, with four runs each (72 SNIRF recordings, about 3.8 hours in total), acquired with a NIRx NIRScout system at two wavelengths (760 and 850 nm). It is a BIDS-NIRS conversion of a public Figshare release (the archive is named GVS_fNIRS_scans.zip). The Figshare record does not link a paper and does not state a task label, so the BIDS task is recorded as unknown. A possibly related publication (Hernández-Román et al., 2023, Eur. J. Neurosci., a galvanic vestibular stimulation fNIRS study) shares the ethics approval number, but the association is not stated by the source. Events are marked by four trigger codes per run (1, 2, 4, 8), and template optode positions are provided.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 system (16 sources, 8 detectors, wavelengths 760 and 850 nm, 3.90625 Hz sampling) in native NIRStar format. The recordings were converted to SNIRF 1.1 and BIDS without filtering or resampling. Events come from the header marker table as start/end pairs of four trigger codes. Optode positions are template coordinates from the NIRStar probeInfo files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,13 +14,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "galvanic vestibular stimulation"
+    },
+    {
+      "term": "vestibular system"
     },
     {
       "term": "SNIRF"
@@ -60,6 +60,7 @@
     "2.39 GB (221 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -70,5 +71,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "9ed735d832d969641d2a5448e0792a187b8948321c5d710bd56d21c9f531a341"
+  "source_hash": "fb479af9167ae618dcb0b17d587d36778010e7c5f5d6020f6273abf5408bac28"
 }
