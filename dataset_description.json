@@ -22,12 +22,13 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.22540213.v1",
-      "URL": "https://figshare.com/articles/dataset/fNIRS_Scans/22540213"
+      "URL": "https://figshare.com/articles/dataset/fNIRS_Scans/22540213",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Montero, Samuel (2023). \"fNIRS Scans\". Figshare, https://doi.org/10.6084/m9.figshare.22540213.v1 (CC-BY-4.0), related study Hernández-Román et al. (2023), Eur. J. Neurosci., https://doi.org/10.1111/ejn.16041, and this NEMAR deposit.",
+  "HowToAcknowledge": "Please cite Montero, Samuel (2023). \"fNIRS Scans\". Figshare, https://doi.org/10.6084/m9.figshare.22540213.v1 (CC-BY-4.0), related study Hern\u00e1ndez-Rom\u00e1n et al. (2023), Eur. J. Neurosci., https://doi.org/10.1111/ejn.16041, and this NEMAR deposit.",
   "Version": "1.0.22",
   "EthicsApprovals": [
-    "Ethical committee of the Faculty of Medicine at the Universidad Autónoma de Puebla (SIEP/C. I/2019/319)"
+    "Ethical committee of the Faculty of Medicine at the Universidad Aut\u00f3noma de Puebla (SIEP/C. I/2019/319)"
   ]
 }

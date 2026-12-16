@@ -11,7 +11,7 @@ The data set is provided in the native NIRStar format (.wl1 and .wl2 file
 
 ## Citation and contact
 
-Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figshare.22540213.v1 (CC-BY-4.0); related study: Hernández-Román et al. (2023), Eur. J. Neurosci., https://doi.org/10.1111/ejn.16041. This deposit is a signal-identical BIDS conversion of that release.
+Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figshare.22540213.v1 (CC-BY-4.0); related study: Hernández-Román et al. (2023), Eur. J. Neurosci., https://doi.org/10.1111/ejn.16041. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -31,7 +31,7 @@ Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figs
 
 ## At a glance
 
-- 18 participant(s); 72 SNIRF recording(s); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRScout 16x24; sampling 3.90625 Hz (conversion is signal-identical; details in Conversion below).
+- 18 participant(s); 72 SNIRF recording(s); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRScout 16x24; sampling 3.90625 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
