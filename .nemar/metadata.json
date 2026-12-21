@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Scans, Montero 2023",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 18 participants, with four runs each (72 SNIRF recordings, 52 channels per recording), acquired with a NIRx NIRScout system at two wavelengths (760 and 850 nm) and exactly 3.90625 Hz. It is a BIDS-NIRS conversion of Figshare release 10.6084/m9.figshare.22540213.v1, which is linked to Hernández-Román et al. (2023, Eur. J. Neurosci., https://doi.org/10.1111/ejn.16041). That paper describes a galvanic vestibular stimulation (GVS) fNIRS paradigm with sham, vibration, and movement comparison conditions. The BIDS task remains unknown; event trigger codes 1, 2, 4, 8 are preserved as recorded without guessing a code-to-condition mapping. Template optode positions are provided.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 system (16 sources, 8 detectors, 52 channels per recording, wavelengths 760 and 850 nm, exactly 3.90625 Hz) in native NIRStar format. Figshare 10.6084/m9.figshare.22540213.v1 is linked to Hernández-Román et al. (2023, Eur. J. Neurosci., https://doi.org/10.1111/ejn.16041), which describes a GVS fNIRS task with sham, vibration, and movement comparison conditions. The recordings were converted to SNIRF 1.1 and BIDS without filtering or resampling. Events come from the header marker table as start/end pairs of numeric trigger codes 1, 2, 4, 8, preserved without guessing their condition mapping. Optode positions are template coordinates from the NIRStar probeInfo files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 18 participants during a galvanic vestibular stimulation (GVS) paradigm with sham, vibration, and movement comparison conditions. Each participant completed four runs, giving 72 continuous-wave recordings (760 and 850 nm) acquired with a NIRx NIRScout system. This is a BIDS-NIRS (SNIRF) conversion of the public Figshare release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 device (16 sources, 8 detectors, 52 channels, 760 and 850 nm) at 3.91 Hz. Four runs per participant each contained four marker pairs (codes 1, 2, 4, 8). Optode positions are template cap-layout coordinates, not digitised per participant. Native NIRStar files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,7 +14,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "galvanic vestibular stimulation"
@@ -23,10 +25,10 @@
       "term": "vestibular system"
     },
     {
-      "term": "SNIRF"
+      "term": "parietal cortex"
     },
     {
-      "term": "NIRx"
+      "term": "temporal cortex"
     }
   ],
   "related_identifiers": [
@@ -48,7 +50,7 @@
     {
       "identifier": "10.1111/ejn.16041",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -71,5 +73,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "fb479af9167ae618dcb0b17d587d36778010e7c5f5d6020f6273abf5408bac28"
+  "source_hash": "51fd9f4bf516bc4de621d2a0e2b85be89aab6dba7ecfbc87e7bb45729e98748c"
 }
