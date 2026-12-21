@@ -3,7 +3,7 @@
 # convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir WORK_ROOT./<ID>
 # (WID passed to the shared upload wrapper as ../../fnirs-bids-20261104./<ID>), no conversion step (the tree was converted,
 # gated and reviewed before; requires WORK_ROOT./<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
-# SNIRF/HDF5 privacy screen (fnirs_bids.privacy with forbidden tokens), dedupe terms from the plan row, VERIFY_OK markers go to
+# SNIRF/HDF5 privacy screen (bids_nirs.privacy with forbidden tokens), dedupe terms from the plan row, VERIFY_OK markers go to
 # WORK_ROOT/events (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> mku1024 S3 upload with sha256
 # read-back -> nemar-cli finish -> live gate post -> verify -> full sha256 read-back -> VERIFY_OK.
 # Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
@@ -57,7 +57,7 @@ say "START $ID (fnirs_deposit) up=$UP"
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=gc.auto GIT_CONFIG_VALUE_0=0 GIT_CONFIG_KEY_1=maintenance.auto GIT_CONFIG_VALUE_1=false
 # ---- markers / existing id
 [ -e $ROOT/PUBLICATION_HOLD ] || hold "PUBLICATION_HOLD missing"
-[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private NEMAR deposit (Bruno 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
+[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): repository copy deposit (Bruno 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
 [ -d $W/PUBLISH_ONCE.d ] || mkdir $W/PUBLISH_ONCE.d
 [ -z "$(ls -A $W/PUBLISH_ONCE.d)" ] || hold "PUBLISH_ONCE.d not empty"
 [ -e $W/PUBLISH_DISABLED ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private deposit, never publish" > $W/PUBLISH_DISABLED
@@ -107,7 +107,7 @@ elif [ $RESUME = 0 ]; then
   MS=$(grep -o "DISTINCT [0-9]*" $RG/matstr.log 2>/dev/null | awk '{print $2}'); MS=${MS:-x}; say "matstr: mat_files=$NMAT $(tail -1 $RG/matstr.log | cut -c1-200)"
   RT=$($PY -c "import json;print(json.load(open('$T/code/summary.json'))['rt_all'])" 2>/dev/null)
   PSNAP=$WORK_ROOT/code/$($PY -c "import json;print(json.load(open('$T/code/summary.json'))['converter_commit'])" 2>/dev/null); [ -d "$PSNAP/scripts" ] || PSNAP=$SNAP   # privacy rules of the converter that wrote the tree
-  ( cd $PSNAP/scripts && $PY -m fnirs_bids.privacy $T $RG/fnirs_privacy.json --tokens $W/conv/forbidden_tokens.txt ) > $RG/fnirs_privacy.log 2>&1
+  ( cd $PSNAP/scripts && $PY -m bids_nirs.privacy $T $RG/fnirs_privacy.json --tokens $W/conv/forbidden_tokens.txt ) > $RG/fnirs_privacy.log 2>&1
   FP=$(grep -o "FNIRS_PRIVACY_FINDINGS [0-9]*" $RG/fnirs_privacy.log | awk '{print $2}'); say "fnirs privacy: $(tail -1 $RG/fnirs_privacy.log | cut -c1-200)"
   $PY $WORK_ROOT/bin/fnirs_datescan.py $T > $RG/datescan.log 2>&1
   DS=$(grep -o "DATESCAN hits=[0-9]*" $RG/datescan.log | cut -d= -f2); EB=$(grep -o "edf_bad=[0-9]*" $RG/datescan.log | cut -d= -f2)

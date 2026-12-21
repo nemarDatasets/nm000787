@@ -2,8 +2,8 @@
 
 - cid: figshare:22540213 | family: nirx | census format: nirx | device: NIRx | licence: CC-BY-4.0 | census hours 3.81 | census participants 18
 - BIDS tree: <PATH_TO_DATA><PATH_TO_DATA>/figshare_22540213/bids
-- converter snapshot: <PATH_TO_DATA>/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
-- dataset config: <PATH_TO_DATA>/code/fc1fc6c232/scripts/fnirs_bids/configs/figshare_22540213.json
+- converter snapshot: <PATH_TO_DATA>/code/fc1fc6c232/scripts/bids_nirs (commit fc1fc6c232)
+- dataset config: <PATH_TO_DATA>/code/fc1fc6c232/scripts/bids_nirs/configs/figshare_22540213.json
 
 ## Gate report
 ```json
@@ -108,10 +108,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (open-science-conversion, scripts/fnirs_bids)",
+      "Name": "bids_nirs converter (open-source conversion, scripts/bids_nirs)",
       "Version": "fc1fc6c232",
-      "CodeURL": "https://github.com/open-science/open-science-conversion/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a public NEMAR dataset copy"
+      "CodeURL": "https://github.com/open-science/open-source conversion/tree/fnirs-bids/scripts/bids_nirs",
+      "Description": "Conversion of the public release to BIDS-NIRS for a public Repository dataset copy"
     }
   ],
   "SourceDatasets": [
@@ -160,7 +160,7 @@ sub-18
 ```
 # fNIRS Scans
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+Repository copy copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Original description (repository metadata, shortened)
 

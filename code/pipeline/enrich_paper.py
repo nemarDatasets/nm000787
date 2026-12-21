@@ -6,7 +6,7 @@ downloaded only when the licence of THAT location is one of CC-BY, CC-BY-SA, CC0
 CC-BY-NC-SA (recorded as non-commercial: allowed for this private, non-commercial copy). Anything else (ND, publisher
 licence, unknown) -> no PDF, citation only. Writes <out>/<id>/decision.json and, when allowed, <doi-slug>.pdf + LICENSE.txt.
 
-usage: python -m fnirs_bids.enrich_paper --out DIR --plan plan.tsv --links paper_links.csv id [id ...]
+usage: python -m bids_nirs.enrich_paper --out DIR --plan plan.tsv --links paper_links.csv id [id ...]
 """
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ import time
 import urllib.parse
 import urllib.request
 
-UA = 'fnirs-enrich/1.0 (<EMAIL_REDACTED>)'
+UA = 'fnirs-enrich/1.0 (contact_email)'
 ALLOWED = {'cc-by': ('CC-BY', 'https://creativecommons.org/licenses/by/4.0/', 'redistribution allowed'),
            'cc-by-sa': ('CC-BY-SA', 'https://creativecommons.org/licenses/by-sa/4.0/', 'redistribution allowed'),
            'cc0': ('CC0', 'https://creativecommons.org/publicdomain/zero/1.0/', 'redistribution allowed'),
@@ -97,7 +97,7 @@ def pmc_aws(pmcid):
 
 
 def openalex(doi):
-    txt, _, _ = get(f'https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}?mailto=<EMAIL_REDACTED>')
+    txt, _, _ = get(f'https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}?mailto=contact_email')
     return json.loads(txt)
 
 
@@ -206,7 +206,7 @@ def resolve(pid, plan, links, out_dir, download=True):
                f'Source of the licence statement: {c["licence_source"]}; retrieved {d["time"]}.',
                'The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.']
         if c['licence'].startswith('cc-by-nc'):
-            lic.append('Non-commercial licence: included only because this NEMAR copy is private and non-commercial; '
+            lic.append('Non-commercial licence: included only because this Repository copy is private and non-commercial; '
                        'remove before any public or commercial release.')
         with open(os.path.join(od, 'LICENSE.txt'), 'w') as fh:
             fh.write('\n'.join(lic) + '\n')

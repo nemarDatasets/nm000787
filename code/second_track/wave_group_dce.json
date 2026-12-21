@@ -1,0 +1,58 @@
+{
+ "base": "70b60de3611485c6e4008a0701445cd5644ba0c7",
+ "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
+ "inputs": {
+  "C": {
+   "base": "70b60de3611485c6e4008a0701445cd5644ba0c7",
+   "json_sha256": "0860989fb5bf1b808235c872159d81f5db6e80b3fc54064a7c205cd6ae5aa4cb",
+   "path": "<PATH_TO_DATA>/audit317/wave_c_1111/levels/nm000787.json",
+   "ready_sha256": "c59177fce790c4914cb2dfcac09430ef60b9ecd5971be65415504c3ed9af75b1"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 4,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "*",
+     "finding": "round 1: 0 code(s) with a stated meaning, unmapped 4. NIRStar trigger codes 1, 2, 4, 8 (one start/end pair each per run, in varying order); the figshare record (GVS fNIRS scans) gives no code meanings.",
+     "quote": "",
+     "source": "C/levels/nm000787.json (wave C round 1, no READY; snapshot C/c2/r1_snapshot)"
+    },
+    {
+     "code": "*",
+     "finding": "event_codes status not_stated; mapped 0; papers: 10.1111/ejn.16041 (oa_pdf); 10.6084/m9.figshare.22540213.v1 (deposit_txt)",
+     "quote": "",
+     "source": "audit317/paper_montage_1111/evidence/nm000787.json (paper round, miner C)"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-unknown_events.json"
+   ],
+   "n_levels": 4,
+   "payload_base": "70b60de3611485c6e4008a0701445cd5644ba0c7",
+   "per_file": [
+    {
+     "codes_added": 4,
+     "file": "task-unknown_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "bids_nirs.second track_dce build-dce (repository copy enrichment, second track wave DCE)"
+}

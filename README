@@ -2,7 +2,7 @@
 
 In short: fNIRS recordings from a galvanic vestibular stimulation (GVS) paradigm with sham, vibration, and movement comparison conditions, four runs per participant (Montero 2023).
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+Repository copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
@@ -33,19 +33,20 @@ Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figs
 
 ## At a glance
 
-- 18 participants; 72 SNIRF recordings; task: unknown; 52 channels per recording (`channel_counts=[52]`); device: NIRx Medizintechnik GmbH NIRScout 16x24; sampling: 3.91 Hz (exactly 3.90625 Hz).
+- 18 participants; 72 SNIRF recordings (4 runs per participant); task: unknown; 52 channels per recording, all `NIRSCWAMPLITUDE`; device: NIRx Medizintechnik GmbH NIRScout 16x24; sampling: exactly 3.90625 Hz.
 
 ## Contents of this copy
 
 - Recordings converted: 72 of 72 selected (nirx files in the release); subjects: 18; total duration: 3.812 h.
+- The sourcedata tree contains 1617 files: source metadata and documentation plus 1610 regular files unpacked under `figshare_22540213/S1/` through `S18/`.
 - fNIRS recording files found by the census, by format: {'nirx': 72}. Only the nirx files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'matlabdrivetag': 378, 'mat': 141}. They stay available from the source repository.
+- Other files in the release, including MAT files, native exports, and event/support files, remain available under `sourcedata/figshare_22540213/`.
 - Per run, the NIRx probeInfo.mat (NIRStar template-head optode positions), nirsInfo.mat, NIRSlab exportData text files (oxy-, deoxy-, total Hb and O2sat), Detectors and Conditions folders (including a second .evt copy), .inf (NIRStar subject-information form), .set, .tpl, .avg, .dat and _config.txt files are not converted; they stay available from the source.
 - Tasks (BIDS task labels): unknown.
 - Device (census): NIRx.
 - Wavelengths (census, nm): 760; 850.
 - Signal type (census): raw CW intensity (NIRx .wl1/.wl2).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 3744}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+- BIDS channel types in the converted files: 72 `*_channels.tsv` files, each with 52 `NIRSCWAMPLITUDE` rows (3,744 rows total); channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
 ## Participants
 
@@ -54,7 +55,7 @@ Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figs
 ## Conversion
 
 - NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_mapping.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-code mapping is retained only in the conversion inputs and is not part of the public data tree.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: NIRx export: events from hdr; positions taken from probeInfo.mat (see Optode positions); NIRx hdr markers are start/end pairs of one code: one event per pair, duration = end - start.
 
@@ -81,11 +82,9 @@ participants.tsv          participants.json
 sub-*/nirs/               72 BIDS-NIRS JSON/TSV/SNIRF recording sets
 code/                     conversion, processing, QC, and review code
 derivatives/neuralreport/ generated report derivative
-sourcedata/figshare_22540213/GVS_fNIRS_scans.zip
-sourcedata/                source metadata, manifest, subject map, and paper record
+sourcedata/figshare_22540213/S1/ through S18/  unpacked native source release, 18 subject folders
+sourcedata/                source metadata, manifest, and paper record
 ```
-
-The archive remains at `sourcedata/figshare_22540213/GVS_fNIRS_scans.zip` for now; archive unpacking happens next in the hydrated workspace.
 
 ## Ethics
 
@@ -93,7 +92,7 @@ The archive remains at `sourcedata/figshare_22540213/GVS_fNIRS_scans.zip` for no
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_22540213/GVS_fNIRS_scans.zip: the release archive in a sanitized form, not the original. It was rewritten twice (CHANGES 1.0.14 and 1.0.15): the dates in the 72 NIRx/BrainVision headers were set to 1 January of the recording year, and the Name field of the 39 NIRx .inf files that held a participant name was blanked; all other archive entries are unchanged. The original unsanitized archive is not part of the current tree; it remains available only from the source record. sourcedata/README gives the origin, retrieval date and the checksums of the file as downloaded (the rewritten archive no longer matches them).
+- sourcedata/figshare_22540213/S1/ through S18/: the unpacked native release, with the dates in the 72 NIRx headers set to 1 January of the recording year and personal-name fields blanked during the identifier screen. MATLAB Drive sync marker files were removed; data and header files remain.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 21 outlier recordings.
@@ -109,4 +108,4 @@ The archive remains at `sourcedata/figshare_22540213/GVS_fNIRS_scans.zip` for no
 - Disagrees (0): nothing.
 ## SNIRF container notes
 - All 72 SNIRF files in the current HEAD were verified directly: all 72 carry non-NaN 3D standard-head template optode coordinates (`sourcePos3D` shape 16x3, `detectorPos3D` shape 8x3, `LengthUnit` = `mm`, matching `optodes.tsv`; not participant-specific digitised measurements). All 72 open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are unchanged.
-- Sanitized archive check (HEAD `sourcedata/figshare_22540213/GVS_fNIRS_scans.zip`): verified directly that all 72 `.hdr` dates are coarsened to Jan 01 (0 non-Jan-01 dates), all 39 `.inf` files that held personal names are blanked (the remaining 33 hold only anonymous alphanumeric subject codes), and no original unsanitized archive is present in HEAD.
+- Sanitized source check: verified directly that all 72 `.hdr` dates are coarsened to Jan 01 (0 non-Jan-01 dates), all 39 `.inf` files that held personal names are blanked (the remaining 33 hold only anonymous alphanumeric subject codes), and MATLAB Drive sync metadata is absent.

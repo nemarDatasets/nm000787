@@ -1,3 +1,6 @@
+1.0.24	2026-12-21
+	- Unpacked sourcedata archive in place, removed MATLAB Drive sync debris, updated manifest and README layout, and scrubbed internal converter and provenance identifiers from code and documentation.
+
 1.0.23	2026-12-21
   - Reconciled README, NEMAR metadata, and all 72 NIRS sidecars with Hernández-Román et al. (2023, doi:10.1111/ejn.16041); documented the GVS paradigm, comparison conditions, preserved unknown task label, trigger codes, 52 channels, and 3.90625 Hz sampling.
   - Scrubbed private infrastructure paths and provenance from tracked code; normalized GeneratedBy to BIDS-NIRS converter; refreshed the official CC-BY-4.0 license.
@@ -60,7 +63,7 @@
   - Replace the source archive with a reviewed de-identified copy.
 
 1.0.3	2026-11-12
-  - Add event trial_type Levels and Track 2 provenance.
+  - Add event trial_type Levels and second track provenance.
 
 1.0.2	2026-11-08
   - Add paper-match provenance and the Figshare paper record under sourcedata.
