@@ -1,12 +1,12 @@
-"""fNIRS dataset -> paper linking, collection routes (Voyager Job; stdlib only; polite per-host pacing via common.http).
+"""fNIRS dataset -> paper linking, collection routes (batch workflow; stdlib only; polite per-host pacing via common.http).
 
-    python3 papers_collect.py repo      -> R5/papers/r1_repo.jsonl      (route 1: repository metadata + files on disk)
-    python3 papers_collect.py reverse   -> R5/papers/r2_reverse.jsonl   (route 2: Europe PMC full text / Crossref
+    python3 papers_collect.py repo      -> DATA_ROOT/papers/r1_repo.jsonl      (route 1: repository metadata + files on disk)
+    python3 papers_collect.py reverse   -> DATA_ROOT/papers/r2_reverse.jsonl   (route 2: Europe PMC full text / Crossref
                                                                          relation / DataCite citations)
-    python3 papers_collect.py title     -> R5/papers/r3_title.jsonl     (route 3: Crossref + Europe PMC title/author/year)
+    python3 papers_collect.py title     -> DATA_ROOT/papers/r3_title.jsonl     (route 3: Crossref + Europe PMC title/author/year)
 
 One JSON line per (cid, reference): {cid, route, kind (doi/pmcid/pmid/url), value, relation, source, evidence}.
-Each route also writes <route>.done with request statistics. HTTP cache: /work/cache, saved as R5/papers/cache/<job>.tar.
+Each route also writes <route>.done with request statistics. HTTP cache: <PATH_TO_DATA>/cache, saved as DATA_ROOT/papers/cache/<job>.tar.
 OpenAlex is NOT called here (shared no-key budget is $0.10/day per IP); candidate DOIs are resolved in papers_link.py
 with free singleton gets.
 """
@@ -22,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from common import CACHE, STATS, WORK, jget, http, log  # noqa: E402
 from papers_lib import read_rows as _read_rows
-from papers_lib import (P, R5, CITE_CUE, clean_doi, extract_ids, is_data_doi, jl, read_rows, split_creators,  # noqa: E402
+from papers_lib import (P, DATA_ROOT, CITE_CUE, clean_doi, extract_ids, is_data_doi, jl, read_rows, split_creators,  # noqa: E402
                         surname_of, title_tokens)
 
 os.makedirs(P, exist_ok=True)
@@ -36,7 +36,7 @@ def read_rows():  # noqa: F811
     lim = int(os.environ.get('LIMIT') or 0)
     return rows[:lim] if lim else rows
 JOB = os.environ.get('JOB_NAME', 'local')
-MAILTO = 'b.aristimunha@gmail.com'
+MAILTO = '<EMAIL_REDACTED>'
 
 
 def restore():
@@ -65,7 +65,7 @@ def save_cache():
 
 def candidates():
     c = {}
-    for x in jl(os.path.join(R5, 'verify', 'candidates.jsonl')):
+    for x in jl(os.path.join(DATA_ROOT, 'verify', 'candidates.jsonl')):
         c[x.get('cid')] = x
     return c
 
@@ -73,7 +73,7 @@ def candidates():
 def meta_by_cid():
     m = {}
     for fn in ('meta.jsonl', 'meta2.jsonl'):
-        for x in jl(os.path.join(R5, 'census', fn)):
+        for x in jl(os.path.join(DATA_ROOT, 'census', fn)):
             m.setdefault(x.get('cid'), {}).update(x)
     return m
 
@@ -513,7 +513,7 @@ def cmd_reverse():
                         relation='mentions dataset id in full text', source='europepmc-fulltext', query=s, hitcount=hc,
                         paper=rec, evidence=f'Europe PMC full-text search {q} (hitCount {hc})')
         for doi in side.get('dataset_dois') or []:
-            st, js, _ = jget('https://api.crossref.org/works?rows=50&mailto=' + MAILTO + '&filter=relation.object:' + urllib.parse.quote(doi, safe=''))
+            st, js, _ = jget('https://api.crossref.orgworks?rows=50&mailto=' + MAILTO + '&filter=relation.object:' + urllib.parse.quote(doi, safe=''))
             for it in ((js or {}).get('message') or {}).get('items') or []:
                 rel = it.get('relation') or {}
                 rtypes = [k for k, v in rel.items() if any(clean_doi(x.get('id')) == doi for x in v)]
@@ -548,7 +548,7 @@ def cmd_title():
         except (TypeError, ValueError):
             y = None
         sn = first_surnames(r)
-        base = 'https://api.crossref.org/works?rows=8&mailto=' + MAILTO + '&select=DOI,title,author,issued,type,container-title,relation'
+        base = 'https://api.crossref.orgworks?rows=8&mailto=' + MAILTO + '&select=DOI,title,author,issued,type,container-title,relation'
         qs = []
         tq = urllib.parse.quote(title[:300])
         flt = ''

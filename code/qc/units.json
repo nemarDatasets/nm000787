@@ -1,7 +1,7 @@
 {
  "id": "figshare_22540213",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_22540213/bids",
+ "tree": "<PATH_TO_DATA><PATH_TO_DATA>/figshare_22540213/bids",
  "n_recordings": 72,
  "n_read": 72,
  "read_errors": [],

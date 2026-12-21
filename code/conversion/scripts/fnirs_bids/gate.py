@@ -14,7 +14,7 @@ from collections import Counter
 
 from .privacy import scan_tree
 
-VALIDATOR = '/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/env/bin/bids-validator-deno'
+VALIDATOR = '<PATH_TO_DATA>/env/bin/bids-validator-deno'
 
 
 def run_validator(tree, exe, out_json):

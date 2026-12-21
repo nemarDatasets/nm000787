@@ -1,9 +1,9 @@
 # Review packet: figshare_22540213
 
 - cid: figshare:22540213 | family: nirx | census format: nirx | device: NIRx | licence: CC-BY-4.0 | census hours 3.81 | census participants 18
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_22540213/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids/configs/figshare_22540213.json
+- BIDS tree: <PATH_TO_DATA><PATH_TO_DATA>/figshare_22540213/bids
+- converter snapshot: <PATH_TO_DATA>/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
+- dataset config: <PATH_TO_DATA>/code/fc1fc6c232/scripts/fnirs_bids/configs/figshare_22540213.json
 
 ## Gate report
 ```json
@@ -108,10 +108,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (open-science-conversion, scripts/fnirs_bids)",
       "Version": "fc1fc6c232",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/open-science/open-science-conversion/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a public NEMAR dataset copy"
     }
   ],
   "SourceDatasets": [

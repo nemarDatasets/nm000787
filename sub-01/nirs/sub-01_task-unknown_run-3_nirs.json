@@ -1,5 +1,6 @@
 {
   "TaskName": "unknown",
+  "TaskDescription": "Galvanic vestibular stimulation (GVS) fNIRS task with sham, vibration, and movement comparison conditions (Hernandez-Roman et al., 2023, doi:10.1111/ejn.16041); numeric event trigger codes (1, 2, 4, 8) are preserved without guessing code-to-condition mapping.",
   "SamplingFrequency": 3.90625,
   "NIRSChannelCount": 52,
   "NIRSSourceOptodeCount": 16,

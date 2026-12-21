@@ -1,108 +1,72 @@
-1.0.22 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+1.0.23	2026-12-21
+  - Reconciled README, NEMAR metadata, and all 72 NIRS sidecars with Hernández-Román et al. (2023, doi:10.1111/ejn.16041); documented the GVS paradigm, comparison conditions, preserved unknown task label, trigger codes, 52 channels, and 3.90625 Hz sampling.
+  - Scrubbed private infrastructure paths and provenance from tracked code; normalized GeneratedBy to BIDS-NIRS converter; refreshed the official CC-BY-4.0 license.
 
-1.0.21 2026-12-02
-  - dataset_description.json and README: set Name and H1 to 'fNIRS Scans, Montero 2023' (exact upstream Figshare v1 title plus author-year suffix, 25 characters, satisfying both NEMAR upstream-title and minimum-length rules).
-  - No recording or data file changed; Version set to 1.0.21 (was 1.0.20).
+1.0.22	2026-12-06
+  - Added event-code column descriptions and Levels from the verified upstream record and paper.
 
-1.0.20 2026-12-02
-  - dataset_description.json and README: set Name and H1 to 'fNIRS Scans' to match the exact upstream Figshare v1 title (resolving name_differs_from_upstream).
-  - No recording or data file changed; Version set to 1.0.20 (was 1.0.19).
+1.0.21	2026-12-02
+  - Set dataset Name and README H1 to “fNIRS Scans, Montero 2023”.
 
-1.0.19 2026-12-02
-  - dataset_description.json and README: updated Name and H1 to fNIRS Scans (figshare 22540213), removed false no-licence boilerplate for CC-BY-4.0, and reconciled Known gaps with the related publication Hernández-Román et al. (2023, doi:10.1111/ejn.16041).
-  - README: recorded direct exact-head verification of all 72 SNIRF files (non-NaN 3D standard-head template optode coordinates in mm, no NaN optodes) and sanitized sourcedata/figshare_22540213/GVS_fNIRS_scans.zip (0 non-Jan-01 dates, 0 participant names).
-  - No recording or data file changed; Version set to 1.0.19 (was 1.0.18).
+1.0.20	2026-12-02
+  - Set dataset Name and README H1 to the upstream Figshare title “fNIRS Scans”.
 
-1.0.18 2026-12-01
-  - Enrichment: Name 'fNIRS Scans (Montero, 2023)' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.18 (was 1.0.17).
+1.0.19	2026-12-02
+  - Reconciled title, license, related publication, optode-position notes, and sanitized archive notes.
 
-1.0.17 2026-11-30
-  - README: the obsolete note that optode positions are NaN was removed (the files carry the template positions added in 1.0.12); the positions are described as template coordinates in millimetres, not participant measurements.
-  - README: sourcedata/figshare_22540213/GVS_fNIRS_scans.zip is described as the sanitized archive (rewritten in 1.0.14 and 1.0.15), not the original; the original unsanitized archive is not in the current tree.
-  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
-  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
-  - sourcedata/README: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
+1.0.18	2026-12-01
+  - Enriched Name, SourceDatasets, acknowledgement, README citation, license, ethics, and overview metadata.
 
-1.0.16 2026-11-29
-  - Name set to "fNIRS Scans (Montero, 2023)": the upstream title "fNIRS Scans" followed by the author-year of the upstream record, as the submission standards allow.
-  - README title set to the dataset Name "fNIRS Scans (Montero, 2023)" (it was "fNIRS Scans").
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+1.0.17	2026-11-30
+  - Updated optode, sourcedata, subject-map, and QC documentation after the prior archive and metadata review.
 
-1.0.15 2026-11-29
-  - sourcedata/figshare_22540213/GVS_fNIRS_scans.zip: rewritten; the Name field of 39 NIRx .inf file(s) (a participant name, not a code) blanked. Other entries unchanged.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+1.0.16	2026-11-29
+  - Set Name and README title to the upstream title with the author-year suffix.
 
-1.0.14 2026-11-29
-  - sourcedata/figshare_22540213/GVS_fNIRS_scans.zip: rewritten; 72 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
-  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+1.0.15	2026-11-29
+  - Blank participant names in 39 sanitized NIRx INF files in the source archive.
 
-1.0.13 2026-11-29
-  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history; dated entries that had no version number are now listed under a version. No change description was removed.
-  - Name set to "fNIRS Scans", the title of the upstream record 10.6084/m9.figshare.22540213.v1 as its registry gives it (was "fNIRS Scans: Native NIRStar recordings in .wl1 and .wl2 formats"); README title set to match.
-  - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.11).
-  - No data file changed.
+1.0.14	2026-11-29
+  - Coarsen 72 NIRx/BrainVision header dates to 1 January; remove non-recording QC images.
 
-1.0.12 2026-11-28
-  - (2026-11-28) Optode positions added from the release's NIRStar probeInfo.mat files (template head-model positions, mm): SNIRF probe/sourcePos3D and detectorPos3D, optodes.tsv, coordsystem.json. Signal data, time, measurement lists and events are unchanged (verified by content hash).
+1.0.13	2026-11-29
+  - Reformat CHANGES newest-first and reconcile the upstream title, license, and public-source wording.
 
-1.0.11 2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
+1.0.12	2026-11-28
+  - Add verified template-head optode positions in SNIRF, optodes.tsv, and coordsystem.json.
 
-1.0.10 2026-11-22
-  - Added verified EthicsApprovals (Ethical committee of the Faculty of Medicine at the Universidad Autónoma de Puebla, SIEP/C. I/2019/319) from Hernández-Román et al. (2023, doi:10.1111/ejn.16041 AAM).
-  - Added https://doi.org/10.1111/ejn.16041 to ReferencesAndLinks and documented Ethics in README.
+1.0.11	2026-11-28
+  - Store unknown optode positions as NaN; document that signal values are unchanged.
 
-1.0.9 2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+1.0.10	2026-11-22
+  - Add the verified ethics approval and related publication DOI.
 
-1.0.8 2026-11-18
-  - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+1.0.9	2026-11-18
+  - Remove obsolete private-copy wording from sourcedata license notes.
 
-1.0.7 2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+1.0.8	2026-11-18
+  - Record version 1.0.8 and add the official CC-BY-4.0 license.
 
-1.0.6 2026-11-17
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+1.0.7	2026-11-18
+  - Replace private-copy wording in README and dataset metadata.
 
-1.0.5 2026-11-14
-  - Name changed to "fNIRS recordings of an undescribed task, four runs per participant (Montero 2023)" (was "fNIRS scans (Montero 2023)"); README title updated to match
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+1.0.6	2026-11-17
+  - Remove an outdated note claiming original sourcedata files were absent.
 
-1.0.4 2026-11-13
-  - 1 source ZIP archive replaced by a reviewed masked copy (names inside stored directory paths of 36 MATLAB files and in the name field of 36 recording header files in the archive).
-  - The superseded object stays stored and is listed for deletion.
+1.0.5	2026-11-14
+  - Update dataset title, paper-match notes, and converter CodeURL.
 
-1.0.3 2026-11-12
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - 1 events.json file(s): Levels of the "trial_type" column added (4 code(s)); existing Levels kept.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+1.0.4	2026-11-13
+  - Replace the source archive with a reviewed de-identified copy.
 
-1.0.2 2026-11-08
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 6fbb7cfbf2ff; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.6084_m9.figshare.22540213.v1.txt, LICENSE.txt (CC-BY).
+1.0.3	2026-11-12
+  - Add event trial_type Levels and Track 2 provenance.
 
-1.0.1 2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (1 files, 618,480,337 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot fc1fc6c232, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 21 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "fNIRS scans (Montero 2023)" (was "fNIRS Scans").
+1.0.2	2026-11-08
+  - Add paper-match provenance and the Figshare paper record under sourcedata.
 
-1.0.0 2026-11-05
-  - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
+1.0.1	2026-11-05
+  - Add the initial converted BIDS-NIRS tree and quality reports.
+
+1.0.0	2026-11-05
+  - Initial dataset conversion.

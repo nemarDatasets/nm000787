@@ -1,5 +1,5 @@
 VERIFY: RESOLVED
-Verifier: lane 7 code A, 2026-11-05T07:02Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree R6/work/figshare_22540213/bids; config nirx_marker_pairs (readers.py read_nirx: consecutive same-code hdr markers -> one event, duration = end - start; raises if the table is not made of pairs).
+Verifier: lane 7 code A, 2026-11-05T07:02Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree WORK_ROOT<PATH_TO_DATA>/figshare_22540213/bids; config nirx_marker_pairs (readers.py read_nirx: consecutive same-code hdr markers -> one event, duration = end - start; raises if the table is not made of pairs).
 P1-1 RESOLVED sub-01 run-1 events.tsv: 4 rows, code 2 at 30.464 s duration 10.24, code 1 at 70.4 s 9.984, code 4 at 110.336 s 9.984, code 8 at 150.528 s 9.728 (was 8 rows with duration n/a); 72 events.tsv, 288 events = gate expected 288 (4 per run); events_note rewritten (the interim "both markers are written as events" text is gone).
 
 --- previous ---

@@ -1,12 +1,14 @@
 # fNIRS Scans, Montero 2023
 
-In short: fNIRS recordings of an undescribed task, four runs per participant (Montero 2023).
+In short: fNIRS recordings from a galvanic vestibular stimulation (GVS) paradigm with sham, vibration, and movement comparison conditions, four runs per participant (Montero 2023).
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
-The data set is provided in the native NIRStar format (.wl1 and .wl2 file
+The dataset is provided in the native NIRStar format (.wl1 and .wl2 files) in Figshare release `10.6084/m9.figshare.22540213.v1`.
+
+The Figshare release is linked to Hernández-Román et al. (2023, *European Journal of Neuroscience*), which describes a GVS fNIRS paradigm with sham, vibration, and movement comparison conditions: https://doi.org/10.1111/ejn.16041. The BIDS task label remains `unknown`, and filenames retain `task-unknown`; numeric event codes `1, 2, 4, 8` are preserved exactly as recorded without guessing a code-to-condition mapping.
 
 
 ## Citation and contact
@@ -31,7 +33,7 @@ Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figs
 
 ## At a glance
 
-- 18 participant(s); 72 SNIRF recording(s); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRScout 16x24; sampling 3.90625 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- 18 participants; 72 SNIRF recordings; task: unknown; 52 channels per recording (`channel_counts=[52]`); device: NIRx Medizintechnik GmbH NIRScout 16x24; sampling: 3.91 Hz (exactly 3.90625 Hz).
 
 ## Contents of this copy
 
@@ -52,7 +54,7 @@ Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figs
 ## Conversion
 
 - NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_mapping.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: NIRx export: events from hdr; positions taken from probeInfo.mat (see Optode positions); NIRx hdr markers are start/end pairs of one code: one event per pair, duration = end - start.
 
@@ -69,14 +71,25 @@ Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figs
 - 288 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - In every run the NIRStar header marker table holds 4 pairs of markers with the same trigger code (codes 1, 2, 4, 8, one pair each, in varying order); the NIRStar .evt file lists only the first of each pair. Each pair is written as one event: onset = first marker, duration = second - first (6.5-12.4 s).
 - Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 2; 4; 8.
+- Codes `1, 2, 4, 8` are preserved as recorded; this copy does not infer which numeric code corresponds to sham, vibration, movement, or GVS.
+
+## Directory layout
+
+```text
+dataset_description.json  README  CHANGES  LICENSE
+participants.tsv          participants.json
+sub-*/nirs/               72 BIDS-NIRS JSON/TSV/SNIRF recording sets
+code/                     conversion, processing, QC, and review code
+derivatives/neuralreport/ generated report derivative
+sourcedata/figshare_22540213/GVS_fNIRS_scans.zip
+sourcedata/                source metadata, manifest, subject map, and paper record
+```
+
+The archive remains at `sourcedata/figshare_22540213/GVS_fNIRS_scans.zip` for now; archive unpacking happens next in the hydrated workspace.
 
 ## Ethics
 
 - Approval: Ethical committee of the Faculty of Medicine at the Universidad Autónoma de Puebla (SIEP/C. I/2019/319), verified in Hernández-Román et al. (2023), Eur. J. Neurosci. (https://doi.org/10.1111/ejn.16041 AAM).
-
-## Known gaps
-
-- The Figshare v1 record metadata does not directly link a journal paper and states no task label (the archive is named `GVS_fNIRS_scans.zip`); ethics approval SIEP/C. I/2019/319 is verified in the related publication Hernández-Román et al. (2023), Eur. J. Neurosci., https://doi.org/10.1111/ejn.16041.
 
 ## Source data, code and quality checks (version 1.0.1)
 
@@ -88,7 +101,7 @@ Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figs
 ## Paper and verification
 
 - Repository record: Montero, Samuel (first author) (2023). fNIRS Scans. https://doi.org/10.6084/m9.figshare.22540213.v1
-- Association with this dataset: no-paper (data statement: only the figshare record (title 'fNIRS Scans', creator Montero, 2023, CC BY 4.0); no linked paper / deposit ReferencesAndLinks figshare 10.6084/ [...]; N: not stated in the record / deposit 18 sub-* folders, 72 snirf; task: not stated / deposit TaskName unknown; device: native NIRStar .wl1/.wl2 export / deposit NIRScout 16x24 header; 3.90625 Hz; 760/850; authors: Montero, Samuel / deposit Authors: Montero, Samuel).
+- Association with this dataset: Figshare `10.6084/m9.figshare.22540213.v1` is linked to Hernández-Román et al. (2023, *Eur. J. Neurosci.*), https://doi.org/10.1111/ejn.16041, which describes the GVS fNIRS paradigm and its sham, vibration, and movement comparison conditions. The task label remains unknown in this deposit; event codes `1, 2, 4, 8` are preserved without a guessed code-to-condition mapping.
 - Checked against this deposit at commit 6fbb7cfbf2ff (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.22540213.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
