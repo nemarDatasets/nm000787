@@ -1,4 +1,5 @@
 1.0.24	2026-12-21
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Unpacked sourcedata archive in place, removed MATLAB Drive sync debris, updated manifest and README layout, and scrubbed internal converter and provenance identifiers from code and documentation.
 
 1.0.23	2026-12-21

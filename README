@@ -1,5 +1,7 @@
 # fNIRS Scans, Montero 2023
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 In short: fNIRS recordings from a galvanic vestibular stimulation (GVS) paradigm with sham, vibration, and movement comparison conditions, four runs per participant (Montero 2023).
 
 Repository copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
