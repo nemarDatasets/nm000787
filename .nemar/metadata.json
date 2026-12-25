@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Scans, Montero 2023",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 18 participants during a galvanic vestibular stimulation (GVS) paradigm with sham, vibration, and movement comparison conditions. Each participant completed four runs, giving 72 continuous-wave recordings with 52 channels acquired on a NIRx NIRScout system. The data are a BIDS-NIRS (SNIRF) conversion of a public Figshare release, with template optode positions and preserved numeric event codes.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 at 3.90625 Hz using wavelengths of 760 and 850 nm, with 16 sources, 8 detectors and 52 channels. Native NIRStar files were converted to SNIRF 1.1 without filtering or resampling. Events were taken from the header marker tables (codes 1, 2, 4, 8). Optode positions are template coordinates from probeInfo.mat.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 18 participants during a galvanic vestibular stimulation (GVS) paradigm with sham, vibration, and movement comparison conditions. Each participant completed four runs, recorded with a NIRx NIRScout system (52 channels, 760/850 nm, 3.90625 Hz). The data were converted from the original NIRStar format to BIDS-NIRS (SNIRF) and include template optode positions and event markers.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 device at 3.90625 Hz using 16 sources and 8 detectors, giving 52 channels at 760 and 850 nm. Each participant completed four runs with event codes 1, 2, 4 and 8. Original NIRStar files were converted to SNIRF 1.1 without filtering or resampling. Optode positions are template-based, not digitised per participant.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "vestibular system"
     },
     {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     },
     {
-      "term": "parietal and temporal cortex"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -62,25 +62,15 @@
     "2.94 GB (866 files)"
   ],
   "formats": [
-    ".avg",
-    ".dat",
-    ".evt",
-    ".hdr",
     ".html",
-    ".inf",
     ".json",
-    ".mat",
     ".md",
     ".py",
-    ".set",
     ".sh",
     ".snirf",
-    ".tpl",
     ".tsv",
     ".txt",
-    ".wl1",
-    ".wl2",
     ".yml"
   ],
-  "source_hash": "5d307b9cb9feb578edeefb4810089ebe0077a16ec05e023abe2bde6a036f6121"
+  "source_hash": "9538802688ed7c2795fb2abffdf043c86dcfc495f858b9bfc2830ebf826929d4"
 }
