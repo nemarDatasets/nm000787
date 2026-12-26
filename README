@@ -40,7 +40,6 @@ Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figs
 ## Contents of this copy
 
 - Recordings converted: 72 of 72 selected (nirx files in the release); subjects: 18; total duration: 3.812 h.
-- The sourcedata tree contains 1617 files: source metadata and documentation plus 1610 regular files unpacked under `figshare_22540213/S1/` through `S18/`.
 - fNIRS recording files found by the census, by format: {'nirx': 72}. Only the nirx files were converted.
 - Per run, the NIRx probeInfo.mat (NIRStar template-head optode positions), nirsInfo.mat, NIRSlab exportData text files (oxy-, deoxy-, total Hb and O2sat), Detectors and Conditions folders (including a second .evt copy), .inf (NIRStar subject-information form), .set, .tpl, .avg, .dat and _config.txt files are not converted; they stay available from the source.
 - Tasks (BIDS task labels): unknown.
@@ -83,7 +82,6 @@ participants.tsv          participants.json
 sub-*/nirs/               72 BIDS-NIRS JSON/TSV/SNIRF recording sets
 code/                     conversion, processing, QC, and review code
 derivatives/neuralreport/ generated report derivative
-sourcedata/                source metadata, manifest, and paper record
 ```
 
 ## Ethics
@@ -92,7 +90,7 @@ sourcedata/                source metadata, manifest, and paper record
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/: the conversion code and inputs used for this copy, conversion and curation scripts, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 21 outlier recordings.
 
