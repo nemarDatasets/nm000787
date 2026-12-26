@@ -42,7 +42,6 @@ Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figs
 - Recordings converted: 72 of 72 selected (nirx files in the release); subjects: 18; total duration: 3.812 h.
 - The sourcedata tree contains 1617 files: source metadata and documentation plus 1610 regular files unpacked under `figshare_22540213/S1/` through `S18/`.
 - fNIRS recording files found by the census, by format: {'nirx': 72}. Only the nirx files were converted.
-- Other files in the release, including MAT files, native exports, and event/support files, remain available under `sourcedata/figshare_22540213/`.
 - Per run, the NIRx probeInfo.mat (NIRStar template-head optode positions), nirsInfo.mat, NIRSlab exportData text files (oxy-, deoxy-, total Hb and O2sat), Detectors and Conditions folders (including a second .evt copy), .inf (NIRStar subject-information form), .set, .tpl, .avg, .dat and _config.txt files are not converted; they stay available from the source.
 - Tasks (BIDS task labels): unknown.
 - Device (census): NIRx.
@@ -84,7 +83,6 @@ participants.tsv          participants.json
 sub-*/nirs/               72 BIDS-NIRS JSON/TSV/SNIRF recording sets
 code/                     conversion, processing, QC, and review code
 derivatives/neuralreport/ generated report derivative
-sourcedata/figshare_22540213/S1/ through S18/  unpacked native source release, 18 subject folders
 sourcedata/                source metadata, manifest, and paper record
 ```
 
@@ -94,7 +92,6 @@ sourcedata/                source metadata, manifest, and paper record
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_22540213/S1/ through S18/: the unpacked native release, with the dates in the 72 NIRx headers set to 1 January of the recording year and personal-name fields blanked during the identifier screen. MATLAB Drive sync marker files were removed; data and header files remain.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 21 outlier recordings.
@@ -103,7 +100,6 @@ sourcedata/                source metadata, manifest, and paper record
 
 - Repository record: Montero, Samuel (first author) (2023). fNIRS Scans. https://doi.org/10.6084/m9.figshare.22540213.v1
 - Association with this dataset: Figshare `10.6084/m9.figshare.22540213.v1` is linked to Hernández-Román et al. (2023, *Eur. J. Neurosci.*), https://doi.org/10.1111/ejn.16041, which describes the GVS fNIRS paradigm and its sham, vibration, and movement comparison conditions. The task label remains unknown in this deposit; event codes `1, 2, 4, 8` are preserved without a guessed code-to-condition mapping.
-- Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.22540213.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.
