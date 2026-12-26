@@ -103,7 +103,6 @@ sourcedata/                source metadata, manifest, and paper record
 
 - Repository record: Montero, Samuel (first author) (2023). fNIRS Scans. https://doi.org/10.6084/m9.figshare.22540213.v1
 - Association with this dataset: Figshare `10.6084/m9.figshare.22540213.v1` is linked to Hernández-Román et al. (2023, *Eur. J. Neurosci.*), https://doi.org/10.1111/ejn.16041, which describes the GVS fNIRS paradigm and its sham, vibration, and movement comparison conditions. The task label remains unknown in this deposit; event codes `1, 2, 4, 8` are preserved without a guessed code-to-condition mapping.
-- Checked against this deposit at commit 6fbb7cfbf2ff (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.22540213.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
