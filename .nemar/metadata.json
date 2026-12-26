@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Scans, Montero 2023",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 18 participants during a galvanic vestibular stimulation (GVS) paradigm with sham, vibration, and movement comparison conditions. Each participant completed four runs, giving 72 continuous-wave recordings with 52 channels each, acquired on a NIRx NIRScout system at 760 and 850 nm. This copy is a BIDS-NIRS (SNIRF) conversion of a public Figshare release, with template optode positions and preserved numeric event codes.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 at a sampling rate of 3.90625 Hz, using 16 sources and 8 detectors (52 channels) at wavelengths of 760 and 850 nm. Four runs per participant were acquired during a GVS paradigm with sham, vibration, and movement conditions. The NIRx exports were converted to SNIRF 1.1 without filtering or resampling. Optode positions are template positions from NIRStar probeInfo files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 18 participants during a galvanic vestibular stimulation (GVS) paradigm with sham, vibration, and movement comparison conditions. Each participant completed four runs, giving 72 recordings acquired with a NIRx NIRScout system at 760 and 850 nm. This copy converts the original Figshare release to BIDS-NIRS (SNIRF) and keeps the numeric event codes (1, 2, 4, 8) as recorded.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 at about 3.906 Hz, with 16 sources, 8 detectors and 52 channels per recording. Native NIRStar files were converted to SNIRF 1.1 without filtering or resampling. Optode positions are template-head coordinates from probeInfo.mat. Events were taken from the header marker pairs.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,16 +14,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "galvanic vestibular stimulation"
     },
     {
       "term": "vestibular system"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "BIDS-NIRS"
@@ -73,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "210b8e0d0c76945e5bbed60c409c162812cccf26f0feb47d39bfdbb5043e23dd"
+  "source_hash": "1ca8fbcbb595acff9705080164fefd532fa1d65799eb719b53e3b3197ff68846"
 }
