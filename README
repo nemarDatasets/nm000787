@@ -54,7 +54,7 @@ Montero, Samuel (2023). "fNIRS Scans". Figshare, https://doi.org/10.6084/m9.figs
 
 ## Conversion
 
-- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
+- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are computed from start/end marker pairs (6.5-12.4 s).
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-code mapping is retained only in the conversion inputs and is not part of the public data tree.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: NIRx export: events from hdr; positions taken from probeInfo.mat (see Optode positions); NIRx hdr markers are start/end pairs of one code: one event per pair, duration = end - start.
