@@ -72,7 +72,7 @@ laneM_setup_home
 export PATH=".:.:$PATH"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
 # the pod mounts the configured data root; quota checks are environment-specific and are not embedded here.
-quota_free(){ $PY -c "import os;g='.';b=g+'/bpinto'
+quota_free(){ $PY -c "import os;g='.';b=g+'/USER'
 try: q=int(os.getxattr(g,'ceph.quota.max_bytes')); u=int(os.getxattr(g,'ceph.dir.rbytes'))
 except Exception: q=219902325555200; u=int(os.getxattr(b,'ceph.dir.rbytes'))
 print(q-u)"; }
