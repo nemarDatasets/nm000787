@@ -151,7 +151,7 @@ sub-18
 ```
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS participant label"
   }
 }
 
@@ -180,7 +180,7 @@ The data set is provided in the native NIRStar format (.wl1 and .wl2 file
 - Recordings converted: 72 of 72 selected (nirx files in the release); subjects: 18; total duration: 3.812 h.
 - fNIRS recording files found by the census, by format: {'nirx': 72}. Only the nirx files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'matlabdrivetag': 378, 'mat': 141}. They stay available from the source repository.
-- Per run, the NIRx probeInfo.mat (NIRStar template-head optode positions), nirsInfo.mat, NIRSlab exportData text files (oxy-, deoxy-, total Hb and O2sat), Detectors and Conditions folders (including a second .evt copy), .inf (NIRStar subject-information form), .set, .tpl, .avg, .dat and _config.txt files are not converted; they stay available from the source.
+- Per run, the NIRx probeInfo.mat (NIRStar template-head optode positions), nirsInfo.mat, NIRSlab exportData text files (oxy-, deoxy-, total Hb and O2sat), Detectors and Conditions folders (including a second .evt copy) and further acquisition and configuration files are not converted; they stay available from the source.
 - Tasks (BIDS task labels): unknown.
 - Device (census): NIRx.
 - Wavelengths (census, nm): 760; 850.
@@ -194,10 +194,10 @@ The data set is provided in the native NIRStar format (.wl1 and .wl2 file
 ## Conversion
 
 - NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels are plain numeric codes.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 72 of 72 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Original files are not included under sourcedata/ in this copy.
 - Notes from the readers: NIRx export: events from hdr; positions (probeInfo.mat) not converted; NIRx hdr markers are start/end pairs of one code: one event per pair, duration = end - start.
 
 ## Optode positions

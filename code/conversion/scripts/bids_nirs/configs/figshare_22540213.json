@@ -2,7 +2,7 @@
  "subjects_expected": 18,
  "subjects_evidence": "Release zip holds 18 subject folders S1..S18 with 4 NIRStar runs each.",
  "events_note": "In every run the NIRStar header marker table holds 4 pairs of markers with the same trigger code (codes 1, 2, 4, 8, one pair each, in varying order); the NIRStar .evt file lists only the first of each pair. Each pair is written as one event: onset = first marker, duration = second - first (6.5-12.4 s).",
- "not_converted_note": "Per run, the NIRx probeInfo.mat (NIRStar template-head optode positions), nirsInfo.mat, NIRSlab exportData text files (oxy-, deoxy-, total Hb and O2sat), Detectors and Conditions folders (including a second .evt copy), .inf (NIRStar subject-information form), .set, .tpl, .avg, .dat and _config.txt files are not converted; they stay available from the source.",
+ "not_converted_note": "Per run, the NIRx probeInfo.mat (NIRStar template-head optode positions), nirsInfo.mat, NIRSlab exportData text files (oxy-, deoxy-, total Hb and O2sat), Detectors and Conditions folders (including a second .evt copy) and further acquisition and configuration files are not converted; they stay available from the source.",
  "known_gaps": [
   "the release states no paradigm and no associated paper was identified; the zip file is named GVS_fNIRS_scans.zip"
  ],

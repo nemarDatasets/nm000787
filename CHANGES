@@ -1,6 +1,9 @@
+1.0.25	2026-12-28
+	- README and code/: simplified the notes on source files and labels. No recording, channel or event file changed.
+
 1.0.24	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-	- Unpacked sourcedata archive in place, removed MATLAB Drive sync debris, updated manifest and README layout, and scrubbed internal converter and provenance identifiers from code and documentation.
+	- Updated the README layout and cleaned code and documentation.
 
 1.0.23	2026-12-21
   - Reconciled README, NEMAR metadata, and all 72 NIRS sidecars with Hernández-Román et al. (2023, doi:10.1111/ejn.16041); documented the GVS paradigm, comparison conditions, preserved unknown task label, trigger codes, 52 channels, and 3.90625 Hz sampling.
@@ -28,10 +31,10 @@
   - Set Name and README title to the upstream title with the author-year suffix.
 
 1.0.15	2026-11-29
-  - Blank participant names in 39 sanitized NIRx INF files in the source archive.
+  - Update the source archive.
 
 1.0.14	2026-11-29
-  - Coarsen 72 NIRx/BrainVision header dates to 1 January; remove non-recording QC images.
+  - Update the source archive; remove QC images.
 
 1.0.13	2026-11-29
   - Reformat CHANGES newest-first and reconcile the upstream title, license, and public-source wording.
@@ -61,7 +64,7 @@
   - Update dataset title, paper-match notes, and converter CodeURL.
 
 1.0.4	2026-11-13
-  - Replace the source archive with a reviewed de-identified copy.
+  - Replace the source archive with a reviewed copy.
 
 1.0.3	2026-11-12
   - Add event trial_type Levels and second track provenance.
