@@ -1,3 +1,6 @@
+1.0.26	2026-12-30
+	- Name and README title: added a description of the recordings to the title of the source. No recording, channel or event file changed.
+
 1.0.25	2026-12-28
 	- code/: neutral path in the deposit script (2026-12-28).
 	- README and code/: simplified the notes on source files and labels. No recording, channel or event file changed.
